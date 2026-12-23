@@ -1,0 +1,1093 @@
+{
+  "notice": "Copyrighted third-party game textures, sounds, and music are intentionally excluded. Supply your own legally owned resource pack files at these relative paths under tex/ and audio/mc/, or run tools/generate_procedural_assets.py to synthesize original CC0 procedural placeholder assets for local testing.",
+  "textures": {
+    "block/andesite.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/anvil.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/anvil_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/azalea_leaves.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/azalea_plant.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/azalea_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/azalea_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/azure_bluet.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/barrel_bottom.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/barrel_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/barrel_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/beehive_end.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/beehive_front.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/beehive_front_honey.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/beehive_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/birch_leaves.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/birch_log.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/birch_log_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/birch_planks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/bookshelf.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/bricks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/bush.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/campfire_fire.png": {
+      "width": 16,
+      "height": 128
+    },
+    "block/campfire_log.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/campfire_log_lit.png": {
+      "width": 16,
+      "height": 64
+    },
+    "block/carved_pumpkin.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/chiseled_stone_bricks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/coal_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/coarse_dirt.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/cobblestone.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/comparator.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/comparator_on.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/composter_bottom.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/composter_compost.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/composter_ready.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/composter_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/composter_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/copper_block.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/copper_lantern.png": {
+      "width": 16,
+      "height": 48
+    },
+    "block/copper_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/cornflower.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/cracked_stone_bricks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/crafting_table_front.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/crafting_table_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/crafting_table_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dandelion.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dark_oak_door_bottom.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dark_oak_door_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dark_oak_leaves.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dark_oak_log.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dark_oak_log_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dark_oak_planks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dark_oak_sapling.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dark_oak_trapdoor.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_bricks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_coal_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_copper_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_diamond_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_emerald_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_gold_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_iron_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_lapis_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_redstone_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_tiles.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/deepslate_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_0.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_1.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_2.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_3.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_4.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_5.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_6.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_7.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_8.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/destroy_stage_9.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/diamond_block.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/diamond_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dirt.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dirt_path_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/dirt_path_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/emerald_block.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/exposed_copper.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/fern.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/flower_pot.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/flowering_azalea_leaves.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/flowering_azalea_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/flowering_azalea_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/furnace_front.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/furnace_front_on.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/furnace_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/furnace_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/glass.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/glass_pane_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/gold_block.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/gold_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/grass_block_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/grass_block_side_overlay.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/grass_block_snow.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/grass_block_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/gravel.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/hay_block_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/hay_block_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/iron_block.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/iron_chain.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/iron_door_bottom.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/iron_door_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/iron_ore.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/item_frame.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/ladder.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/lantern.png": {
+      "width": 16,
+      "height": 48
+    },
+    "block/large_fern_bottom.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/large_fern_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/leaf_litter.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/lightning_rod.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/lightning_rod_on.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/lily_pad.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/moss_block.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/mossy_cobblestone.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/mossy_stone_bricks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/oak_leaves.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/oak_log.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/oak_log_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/oak_planks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/oak_trapdoor.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/oxeye_daisy.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/oxidized_copper.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/podzol_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/podzol_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/polished_andesite.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/poppy.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/potted_azalea_bush_plant.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/potted_azalea_bush_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/potted_azalea_bush_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/potted_flowering_azalea_bush_plant.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/potted_flowering_azalea_bush_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/potted_flowering_azalea_bush_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/pumpkin_side.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/pumpkin_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/rail.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/redstone_dust_dot.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/redstone_dust_line0.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/redstone_dust_line1.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/redstone_dust_overlay.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/redstone_lamp.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/redstone_lamp_on.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/redstone_torch.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/redstone_torch_off.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/sand.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/short_grass.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/smooth_stone.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/spruce_door_bottom.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/spruce_door_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/spruce_leaves.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/spruce_log.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/spruce_log_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/spruce_planks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/spruce_sapling.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/spruce_trapdoor.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/stone.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/stone_bricks.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/stripped_oak_log.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/stripped_oak_log_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/stripped_spruce_log.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/stripped_spruce_log_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/sugar_cane.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/sweet_berry_bush_stage3.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/tall_grass_bottom.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/tall_grass_top.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/torch.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/water_flow.png": {
+      "width": 32,
+      "height": 1024
+    },
+    "block/water_still.png": {
+      "width": 16,
+      "height": 512
+    },
+    "block/weathered_copper.png": {
+      "width": 16,
+      "height": 16
+    },
+    "block/wildflowers.png": {
+      "width": 16,
+      "height": 16
+    },
+    "entity/bee.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/bee_angry.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/bee_nectar.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/chest_copper.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/chest_copper_exposed.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/chest_copper_oxidized.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/chest_copper_weathered.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/chest_normal.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/chicken.png": {
+      "width": 64,
+      "height": 32
+    },
+    "entity/copper_golem.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/copper_golem_exposed.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/copper_golem_eyes.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/copper_golem_eyes_exposed.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/copper_golem_eyes_oxidized.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/copper_golem_eyes_weathered.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/copper_golem_oxidized.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/copper_golem_weathered.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/iron_golem.png": {
+      "width": 128,
+      "height": 128
+    },
+    "entity/iron_golem_crackiness_high.png": {
+      "width": 128,
+      "height": 128
+    },
+    "entity/iron_golem_crackiness_low.png": {
+      "width": 128,
+      "height": 128
+    },
+    "entity/iron_golem_crackiness_medium.png": {
+      "width": 128,
+      "height": 128
+    },
+    "entity/sign_oak.png": {
+      "width": 64,
+      "height": 32
+    },
+    "entity/sign_spruce.png": {
+      "width": 64,
+      "height": 32
+    },
+    "entity/steve.png": {
+      "width": 64,
+      "height": 64
+    },
+    "entity/zombie.png": {
+      "width": 64,
+      "height": 64
+    },
+    "env/clouds.png": {
+      "width": 256,
+      "height": 256
+    },
+    "env/foliage.png": {
+      "width": 256,
+      "height": 256
+    },
+    "env/grass.png": {
+      "width": 256,
+      "height": 256
+    },
+    "env/moon_phases.png": {
+      "width": 128,
+      "height": 64
+    },
+    "env/rain.png": {
+      "width": 64,
+      "height": 256
+    },
+    "env/shadow.png": {
+      "width": 64,
+      "height": 64
+    },
+    "env/sun.png": {
+      "width": 32,
+      "height": 32
+    },
+    "font/ascii.png": {
+      "width": 128,
+      "height": 128
+    },
+    "item/coal.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/copper_ingot.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/diamond.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/diamond_pickaxe.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/emerald.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/gold_ingot.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/honeycomb.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/iron_axe.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/iron_ingot.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/iron_pickaxe.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/lapis_lazuli.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/raw_copper.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/raw_gold.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/raw_iron.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/redstone.png": {
+      "width": 16,
+      "height": 16
+    },
+    "item/shears.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/angry.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/big_smoke_0.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_1.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_10.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_11.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_2.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_3.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_4.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_5.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_6.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_7.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_8.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/big_smoke_9.png": {
+      "width": 16,
+      "height": 16
+    },
+    "particle/critical_hit.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/damage.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/drip_fall.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/drip_hang.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/drip_land.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/flame.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/flash.png": {
+      "width": 32,
+      "height": 32
+    },
+    "particle/generic_0.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/generic_1.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/generic_2.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/generic_3.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/generic_4.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/generic_5.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/generic_6.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/generic_7.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/glint.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/glow.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/heart.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/lava.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/splash_0.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/splash_1.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/splash_2.png": {
+      "width": 8,
+      "height": 8
+    },
+    "particle/splash_3.png": {
+      "width": 8,
+      "height": 8
+    }
+  },
+  "sounds": [
+    "block/beehive/shear.wav",
+    "block/chest/close1.wav",
+    "block/chest/open.wav",
+    "block/copper/break1.wav",
+    "block/copper/step1.wav",
+    "block/copper/step2.wav",
+    "block/copper_chest/copper_chest_close1.wav",
+    "block/copper_chest/copper_chest_open1.wav",
+    "block/copper_statue/become_statue1.wav",
+    "block/copper_statue/become_statue2.wav",
+    "block/copper_statue/hit1.wav",
+    "block/copper_statue/hit2.wav",
+    "block/copper_statue/place1.wav",
+    "block/copper_statue/place2.wav",
+    "block/copper_statue/place3.wav",
+    "block/copper_statue/place4.wav",
+    "dig/grass1.wav",
+    "dig/wood1.wav",
+    "dig/wood2.wav",
+    "item/axe/scrape1.wav",
+    "item/axe/scrape2.wav",
+    "item/axe/scrape3.wav",
+    "item/honeycomb/wax_on1.wav",
+    "item/honeycomb/wax_on2.wav",
+    "mob/bee/loop1.wav",
+    "mob/coppergolem/item_drop.wav",
+    "mob/coppergolem/item_no_drop.wav",
+    "mob/coppergolem/no_item_get.wav",
+    "mob/coppergolem/no_item_no_get.wav",
+    "mob/coppergolem/oxidized/spin1.wav",
+    "mob/coppergolem/oxidized/step1.wav",
+    "mob/coppergolem/oxidized/step3.wav",
+    "mob/coppergolem/oxidized/step5.wav",
+    "mob/coppergolem/regular/hurt1.wav",
+    "mob/coppergolem/regular/hurt2.wav",
+    "mob/coppergolem/regular/spin1.wav",
+    "mob/coppergolem/regular/spin2.wav",
+    "mob/coppergolem/regular/step1.wav",
+    "mob/coppergolem/regular/step2.wav",
+    "mob/coppergolem/regular/step3.wav",
+    "mob/coppergolem/regular/step4.wav",
+    "mob/coppergolem/regular/step5.wav",
+    "mob/coppergolem/spawn.wav",
+    "random/click.wav",
+    "random/orb.wav",
+    "random/pop.wav",
+    "step/grass1.wav",
+    "step/grass2.wav",
+    "step/stone1.wav",
+    "step/stone2.wav"
+  ]
+}

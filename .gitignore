@@ -1,0 +1,19 @@
+# Compiled shared libraries & test binaries
+src/librast.so
+src/librast.dylib
+tools/smoke_test
+smoke_test.ppm
+*.o
+
+# Generated media, caches, and user-supplied asset packs
+out/
+tmp/
+tex/
+audio/
+__pycache__/
+*.pyc
+*.mp4
+*.wav
+*.ogg
+*.flac
+.DS_Store
